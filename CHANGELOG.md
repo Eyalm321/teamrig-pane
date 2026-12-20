@@ -1,5 +1,48 @@
 # Changelog
 
+## [0.91.0](https://github.com/Eyalm321/teamrig-pane/compare/teamrig-ui-v0.90.0...teamrig-ui-v0.91.0) (2026-12-20)
+
+
+### ⚠ BREAKING CHANGES
+
+* rename the plugin teamrig-pane to teamrig-ui (T2780)
+
+### Features
+
+* **hooks:** the teamrig-pane copy stands down when teamrig-ui is loaded (T2780) ([5ab0a69](https://github.com/Eyalm321/teamrig-pane/commit/5ab0a691a062f9da4d0f37726941de3df0919bc1))
+* **pane:** a press on the Overview tab's window line picks it, and the leaders' approvals open from their folded row (T5682) ([09a1851](https://github.com/Eyalm321/teamrig-pane/commit/09a18519eae94c0989ef46eb571a3decaec19c25))
+* **pane:** a Replies tab lists the replies the team owes, the session's own or the lead's whole team (T5800) ([07f8c70](https://github.com/Eyalm321/teamrig-pane/commit/07f8c707097c0835992cc00f92ce49b19463c273))
+* **pane:** a Scope row on the Replies tab picks the session's own replies or the team's (T5800) ([a96842b](https://github.com/Eyalm321/teamrig-pane/commit/a96842b4190994d3c6fe04b710c1196725884c12))
+* **pane:** an Overview source reads the decisions while its tab shows, cut to since the meeting, 24 h or 7 d (T5682) ([8db3289](https://github.com/Eyalm321/teamrig-pane/commit/8db32894a23962653327ffdcec9d72241efe646f))
+* **pane:** an Overview tab, first in the switch on z, lists the owner's decisions and the leaders' calls in the window (T5682) ([a7e9d75](https://github.com/Eyalm321/teamrig-pane/commit/a7e9d7576d75094c6152be4a9bbea44a4cdc1571))
+* **pane:** read teamrig's decisions document into the rows an Overview view draws (T5682) ([7057ad5](https://github.com/Eyalm321/teamrig-pane/commit/7057ad541b6d61899935837a03e2e6b4528bddf1))
+* **pane:** read teamrig's replies document into the rows a Replies view draws (T5800) ([039397c](https://github.com/Eyalm321/teamrig-pane/commit/039397c017066bcd62efa4d969ad886958900929))
+* **pane:** the Replies tab's source reads the replies owed while the tab shows (T5800) ([236e9d4](https://github.com/Eyalm321/teamrig-pane/commit/236e9d455a0c8133ecafa36020827af016575db6))
+* **release:** a rename probe proves an old teamrig-pane install updates onto the copy beside teamrig-ui (T2780) ([1868864](https://github.com/Eyalm321/teamrig-pane/commit/18688643526b0651e26b38a0b31f542bc31ff284))
+* **release:** a tool writes the teamrig-pane copy of the plugin (T2780) ([230bc2b](https://github.com/Eyalm321/teamrig-pane/commit/230bc2b2c9d9888b24de332bc987dadeacf3295a))
+* **scripts:** the core sync also copies teamrig's last-typed record format, a second read entry beside the register read (T5126) ([24c279d](https://github.com/Eyalm321/teamrig-pane/commit/24c279dcc2b158194fa2019e65c107b0e27c15da))
+* **teams:** the Teams tab names a config role the pane has no words for by its key (T6941) ([d30de03](https://github.com/Eyalm321/teamrig-pane/commit/d30de0379bd23e122ad0b5076e00f0e33d6ae592))
+* the marketplace lists teamrig-pane from its copy beside teamrig-ui (T2780) ([5783df5](https://github.com/Eyalm321/teamrig-pane/commit/5783df5eef50ba8755f374f2d689c63f23d4d87f))
+* **ui:** teamrig ui reads the register on teamrig's event stream, as the dock does (T5066) ([58eec66](https://github.com/Eyalm321/teamrig-pane/commit/58eec666356116e8eb5ca67c775b4156a128bd5a))
+* **ui:** the UI's processes follow a program as a spawn stream (T5066) ([06e1e61](https://github.com/Eyalm321/teamrig-pane/commit/06e1e61292d9eafd45e51385b1a535b52b0bb3df))
+
+
+### Bug Fixes
+
+* **config:** read each team config with the person's home folder for its ~/ paths (T6105) ([467aa94](https://github.com/Eyalm321/teamrig-pane/commit/467aa94d5f9b7fa24812fb468e561af911a2c738))
+* **githooks:** commit-msg stamps each commit with the program, model and effort that made it (T6120) ([04cb4db](https://github.com/Eyalm321/teamrig-pane/commit/04cb4dbc4febef7f1f545421a2960bbff33c8e63))
+* **marketplace:** keep the catalog named teamrig-pane, so a fresh add installs as the docs say (T2780) ([029fc4f](https://github.com/Eyalm321/teamrig-pane/commit/029fc4f583effbb13f601b1052098f8f1146f305))
+* **pane:** the guide skill's description stays at 30 words with Overview named (T5682) ([5727592](https://github.com/Eyalm321/teamrig-pane/commit/57275927f62564acd2b0212739f44041cf31112b))
+* **plan:** give core's wait context an empty away set, as the plan document names no away ids (T6105) ([e81434d](https://github.com/Eyalm321/teamrig-pane/commit/e81434d8fc9027be567dcac05a2ae88a0b1ba6ad))
+* **scripts:** the core sync reads no dynamic import into comments or string text (T6105) ([1453ea6](https://github.com/Eyalm321/teamrig-pane/commit/1453ea6e841bef258a2631fe3fe014cb8f379737))
+* **source:** a segment over 4 MiB names a problem instead of failing every poll (T6654) ([074c87e](https://github.com/Eyalm321/teamrig-pane/commit/074c87e15be1fb61aebe862ea63832656dcd6544))
+* **source:** name a snapshot the read skipped apart from the log's lines, as teamrig does (T6105) ([7dc65f8](https://github.com/Eyalm321/teamrig-pane/commit/7dc65f8b4b65a2959df98be96bf34b372820530e))
+
+
+### Code Refactoring
+
+* rename the plugin teamrig-pane to teamrig-ui (T2780) ([8389819](https://github.com/Eyalm321/teamrig-pane/commit/838981913c2d498b421ed9d2f9cdb4e47fa152d7))
+
 ## [0.90.0](https://github.com/teamrig/teamrig-pane/compare/teamrig-ui-v0.89.0...teamrig-ui-v0.90.0) (2026-12-05)
 
 
